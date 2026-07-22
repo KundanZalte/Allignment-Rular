@@ -1,0 +1,31 @@
+Privacy Policy for Alignment Ruler
+
+Last Updated: July 2026
+
+Alignment Ruler respects your privacy.
+
+Data Collection
+
+Alignment Ruler does not collect, store, transmit, or share any personal information or browsing data.
+
+Website Access
+
+The extension accesses the active webpage only to display ruler guides, alignment tools, and grid overlays requested by the user.
+
+No webpage content is transmitted to external servers.
+
+Third-Party Services
+
+Alignment Ruler does not use analytics, advertising, tracking services, or third-party APIs.
+
+Data Sharing
+
+No user data is sold, shared, or transferred to third parties.
+
+Contact
+
+For questions about this privacy policy, contact:
+
+Your Name or Organization
+
+Email: kzaltekk@gmail.com

@@ -1,0 +1,28 @@
+/* content.css */
+
+#alignment-ruler {
+    position: fixed;
+    z-index: 9999;
+    pointer-events: none;
+  }
+  
+  .horizontal-ruler {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: red;
+    cursor: ns-resize; /* Cursor for vertical resize */
+  }
+  
+  .vertical-ruler {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1px;
+    height: 100%;
+    background-color: red;
+    cursor: ew-resize; /* Cursor for horizontal resize */
+  }
+  

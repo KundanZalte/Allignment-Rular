@@ -1,0 +1,10 @@
+/* Customize the appearance of the alignment scale */
+#alignment-scale {
+  position: fixed;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: red; /* Change the color as desired */
+  z-index: 9999; /* Ensure it appears on top of other elements */
+}
